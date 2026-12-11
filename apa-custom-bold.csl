@@ -2252,7 +2252,7 @@
       <key variable="original-date"/>
       <key macro="source-archive"/>
     </sort>
-    <layout>
+    <layout prefix="• ">
       <choose>
         <if match="any" variable="archive archive-place container-title DOI number publisher references URL">
           <text macro="bibliography"/>
